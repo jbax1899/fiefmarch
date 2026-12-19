@@ -12,10 +12,10 @@
     "smoke": "bun run scripts/smoke.ts"
   },
   "dependencies": {
-    "@hono/bun": "1.0.1",
+    "@hono/bun": "1.0.2",
     "hono": "4.13.16"
   },
   "devDependencies": {
-    "bun-types": "1.4.4"
+    "bun-types": "1.4.5"
   }
 }
